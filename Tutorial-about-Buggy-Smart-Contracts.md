@@ -1,3 +1,11 @@
+# 2024-07-benddao
+
+- [Report](https://code4rena.com/reports/2024-07-benddao)
+
+# 2024-09-fenix-finance
+
+- [Report](https://code4rena.com/reports/2024-09-fenix-finance)
+
 # 2024-08-superposition
 
 - [Report](https://code4rena.com/reports/2024-08-superposition)
