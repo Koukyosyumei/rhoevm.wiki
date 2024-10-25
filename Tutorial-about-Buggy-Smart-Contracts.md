@@ -1,3 +1,15 @@
+# 2024-08-superposition
+
+- [Report](https://code4rena.com/reports/2024-08-superposition)
+
+7 High Risks
+
+# 2024-08-wildcat
+
+- [Report](https://code4rena.com/reports/2024-08-wildcat)
+
+1 High Risks
+
 # 2024-08-phi
 
 - [Repo](https://github.com/code-423n4/2024-08-phi)
